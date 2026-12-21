@@ -14,8 +14,6 @@ https://github.com/RS-labhub/ask-her-out/assets/117426013/ed08488c-2096-4f21-b77
 ## But... I have a crush on you
 "But... I have a crush on you 💓" is a fun interactive "ask her out" web application designed to help you propose to your crush in a creative and personalized way. Inspired by the fear of rejection and the difficulty of expressing our feelings, the project turns a simple proposal into an engaging experience that gives you a unique chance to express your love and, hopefully, win their heart. 🤗
 
-**Song**: [Ello Ji Sanam Hum Aa Gaye](https://www.youtube.com/watch?v=8AmQ99-ZN2Y) | Andaz Apna Apna | Aamir Khan, Raveena Tandon | Vicky Mehta, Behroze
-
 https://github.com/RS-labhub/ask-her-out/assets/117426013/6f1f4923-50d1-4b85-96bd-99a1b84c78ee
 
 <p align="center">Video Demonstration</p>

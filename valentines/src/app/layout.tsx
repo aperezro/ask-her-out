@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { posix } from "node:path";
-import Script from "next/script";
 import { preinit, preload } from "react-dom";
 import { basePath, photos } from "@/photos";
 import "./globals.css";
@@ -31,10 +30,7 @@ export default function RootLayout({
 
   return (
     <html lang="en">
-      <body>
-        {children}
-        {basePath && <Script src={`${assets}/js/music.js`} />}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
