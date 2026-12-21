@@ -1,14 +1,19 @@
 {
   "name": "ask-her-out",
   "version": "1.0.0",
-  "description": "But... I Love You - a fun interactive web app to ask your crush out.",
-  "homepage": "https://ask-her-out.rohansrma.me/",
+  "description": "But... I have a crush on you - a fun interactive web app to ask your crush out.",
+  "homepage": "https://aperezro.github.io/ask-her-out/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/RS-labhub/ask-her-out.git"
+    "url": "https://github.com/aperezro/ask-her-out.git"
   },
   "author": "Rohan Sharma",
   "license": "Apache-2.0",
+  "scripts": {
+    "build": "NEXT_PUBLIC_BASE_PATH=/valentines/game npm --prefix valentines run build",
+    "build:pages": "sh scripts/build-pages.sh",
+    "start": "python3 -m http.server 5500 --bind 127.0.0.1"
+  },
   "dependencies": {
     "flagsmith": "^3.24.0"
   }

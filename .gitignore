@@ -1,2 +1,8 @@
 /node_modules
 .env
+/dist/
+
+# Only the six photos used by the game belong in this fork.
+/valentines/public/github-demo.gif
+/valentines/public/game-photos/*
+!/valentines/public/game-photos/[1-6].avif

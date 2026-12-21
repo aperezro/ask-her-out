@@ -1,9 +1,9 @@
 <p align="right">
-    <img src="assets/img/logo.png" alt="But.. I Love You Logo" width="50px" height="50px">
+    <img src="assets/img/logo.png" alt="But.. I have a crush on you Logo" width="50px" height="50px">
 </p>
 
 <h1 align="center">
-    But... <br>I Love You ❣️
+    But... <br>I have a crush on you ❣️
 </h1>
 
 
@@ -11,8 +11,8 @@
 
 https://github.com/RS-labhub/ask-her-out/assets/117426013/ed08488c-2096-4f21-b77b-d72781d80537
 
-## But... I Love You
-"But... I Love You 💓" is a fun interactive "ask her out" web application designed to help you propose to your crush in a creative and personalized way. Inspired by the fear of rejection and the difficulty of expressing our feelings, the project turns a simple proposal into an engaging experience that gives you a unique chance to express your love and, hopefully, win their heart. 🤗
+## But... I have a crush on you
+"But... I have a crush on you 💓" is a fun interactive "ask her out" web application designed to help you propose to your crush in a creative and personalized way. Inspired by the fear of rejection and the difficulty of expressing our feelings, the project turns a simple proposal into an engaging experience that gives you a unique chance to express your love and, hopefully, win their heart. 🤗
 
 **Song**: [Ello Ji Sanam Hum Aa Gaye](https://www.youtube.com/watch?v=8AmQ99-ZN2Y) | Andaz Apna Apna | Aamir Khan, Raveena Tandon | Vicky Mehta, Behroze
 
@@ -40,33 +40,46 @@ https://github.com/RS-labhub/ask-her-out/assets/117426013/59831c53-631f-4c14-b8f
 2. Bootstrap 5
 3. HTML5, CSS3, JavaScript
 
-## Setup and Contributions Guidelines
+## Run locally
 
-- These are the steps required to install/run the project.
-- You can also directly proceed by using the live [demo link](https://ask-her-out.rohansrma.me/)
+The customized [Valentines game](https://github.com/visibait/valentines) is included in `valentines/`. Use Node.js 20.9 or newer and Python 3. From the repository root, run
 
+```sh
+npm ci --prefix valentines
+npm run build
+npm start
+```
 
-1. Clone the Repository: Open a terminal or command prompt and clone the ask-her-out repository from GitHub using the following command:
+Open [the home page](http://127.0.0.1:5500/). After the compliments, **Click at Your Own Risk** opens [the memory game](http://127.0.0.1:5500/valentines/game/) on the same server.
 
-  ```bash
-    git clone https://github.com/RS-labhub/ask-her-out.git
-  ```
+### Personalize the photos
 
-2. Navigate to the Repository Directory: Change your current directory to the cloned ask-her-out repository:
+Replace `1.avif` through `6.avif` in `valentines/public/game-photos/` with six square photos. The twelve cards and the proposal background use the same photos. Run `npm run build` from the outer directory after editing the game or its photos, then reload the page. The build generates `valentines/game/`.
 
-  ```bash
-    cd ask-her-out
-  ```
+## GitHub Pages
 
-3. Run ask-her-out web application using "Open with Live Server"
+The editable files live on `main`. The static site on `codex/pages` is built for [aperezro.github.io/ask-her-out/](https://aperezro.github.io/ask-her-out/). In [Pages settings](https://github.com/aperezro/ask-her-out/settings/pages), choose **Deploy from a branch**, select **codex/pages** and **/(root)**, then save.
 
-5. Once the application is running, open a web browser and navigate to the specified address, and yeah! you're all set to use the ask-her-out.
-<p align="center">
-  The running port should look like this
-</p>
-<p align="center">
-<img src="media/screenshots/port.png" >
-</p>
+### Update the published files
+
+After editing the source or replacing photos, run the following from `main` with rsync installed. This creates the static site without changing the local version on port 5500.
+
+```sh
+npm run build:pages
+python3 -m http.server 5501 --bind 127.0.0.1 --directory dist
+```
+
+Preview [the Pages build](http://127.0.0.1:5501/ask-her-out/), then stop the preview with Ctrl+C. Commit your source changes on `main`. To update the publishing branch in a clean worktree, run
+
+```sh
+git fetch origin
+git worktree add --detach dist/publish origin/codex/pages
+rsync -a --delete --exclude=.git dist/ask-her-out/ dist/publish/
+git -C dist/publish add -A
+git -C dist/publish commit -m "Update the Pages site"
+git -C dist/publish push origin HEAD:refs/heads/codex/pages
+git worktree remove dist/publish
+```
 
 ### Meet the Author
 

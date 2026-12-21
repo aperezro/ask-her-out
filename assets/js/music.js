@@ -1,5 +1,5 @@
 (function () {
-  var SRC = (window.MUSIC_BASE || '') + 'assets/audio/song.mp3';
+  var SRC = new URL('../audio/song.mp3', document.currentScript.src).href;
   var KEY_TIME = 'ily_music_time';
   var KEY_PLAYING = 'ily_music_playing';
 

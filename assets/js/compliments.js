@@ -17,8 +17,3 @@ setInterval(hearts, 100);
 function scrollToBottom() {
     document.querySelector('.screens__track').classList.add('is-revealed');
 }
-
-
-function myFunction() {
-    window.location.href = "loading.html";
-}

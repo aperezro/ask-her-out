@@ -1,48 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ask-her-out.rohansrma.me/</loc>
+    <loc>https://aperezro.github.io/ask-her-out/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ask-her-out.rohansrma.me/pages/compliments.html</loc>
+    <loc>https://aperezro.github.io/ask-her-out/pages/compliments.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://ask-her-out.rohansrma.me/pages/loading.html</loc>
+    <loc>https://aperezro.github.io/ask-her-out/pages/loading.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://ask-her-out.rohansrma.me/pages/propose.html</loc>
+    <loc>https://aperezro.github.io/ask-her-out/pages/propose.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ask-her-out.rohansrma.me/pages/date.html</loc>
+    <loc>https://aperezro.github.io/ask-her-out/pages/date.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ask-her-out.rohansrma.me/pages/yes.html</loc>
+    <loc>https://aperezro.github.io/ask-her-out/pages/yes.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ask-her-out.rohansrma.me/pages/no-still-hate.html</loc>
+    <loc>https://aperezro.github.io/ask-her-out/pages/no-still-hate.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://ask-her-out.rohansrma.me/pages/no-boyfriend.html</loc>
+    <loc>https://aperezro.github.io/ask-her-out/pages/no-boyfriend.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://ask-her-out.rohansrma.me/pages/no-final.html</loc>
+    <loc>https://aperezro.github.io/ask-her-out/pages/no-final.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://aperezro.github.io/ask-her-out/valentines/game/</loc>
   </url>
 </urlset>
