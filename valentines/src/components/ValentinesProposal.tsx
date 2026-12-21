@@ -133,8 +133,9 @@ export default function ValentinesProposal() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
-            I have a crush on you!
-            <p className="text-sm mt-4">I’m so glad you said yes! 💌</p>
+            <h2 className={`relative z-10 text-balance ${playfairDisplay.className}`}>
+              I’m so glad you said yes! 💌
+            </h2>
             <p className="relative z-10 mt-3 text-balance text-base leading-relaxed text-rose-200 sm:text-lg">
               We are going to Broadway on Feb 12
               <br />
