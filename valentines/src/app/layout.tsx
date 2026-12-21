@@ -4,10 +4,12 @@ import { preinit, preload } from "react-dom";
 import { basePath, photos } from "@/photos";
 import "./globals.css";
 
+const title = "???invite";
+
 export const metadata: Metadata = {
-  title: "Match the photo pairs - I have a crush on you",
-  description:
-    "Play a unique Valentine's card game. Complete the collection to reveal a romantic proposal!",
+  title,
+  openGraph: { title, siteName: title },
+  twitter: { title },
   keywords: [
     "Valentine's card game",
     "romantic proposal game",
