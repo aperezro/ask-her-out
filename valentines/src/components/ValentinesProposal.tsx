@@ -135,6 +135,11 @@ export default function ValentinesProposal() {
           >
             I have a crush on you!
             <p className="text-sm mt-4">I’m so glad you said yes! 💌</p>
+            <p className="relative z-10 mt-3 text-balance text-base leading-relaxed text-rose-200 sm:text-lg">
+              We are going to Broadway on Feb 12
+              <br />
+              and on a surprise date on Feb 14!
+            </p>
             <Image
               src={`${basePath}/hamster_jumping.gif`}
               alt="Happy hamster"
