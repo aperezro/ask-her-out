@@ -93,9 +93,9 @@ export default function ValentinesProposal() {
             </div>
 
             <h2
-              className={`text-3xl sm:text-5xl font-semibold mb-8 ${playfairDisplay.className}`}
+              className={`text-balance text-3xl sm:text-5xl font-semibold mb-8 ${playfairDisplay.className}`}
             >
-              Will you be my Valentine?
+              Katie, will you be my valentine?
             </h2>
             <div className="relative flex w-full max-w-3xl flex-col items-center">
               <Image
@@ -118,7 +118,7 @@ export default function ValentinesProposal() {
                   onMouseEnter={() => setPosition(getRandomPosition())}
                   onClick={() => setPosition(getRandomPosition())}
                 >
-                  No, I won&apos;t 😢
+                  Fuh No, I won&apos;t 😢
                 </button>
               </div>
             </div>
