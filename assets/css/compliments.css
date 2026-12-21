@@ -15,7 +15,7 @@ body{
 .screens {
     position: fixed;
     inset: 0;
-    overflow: hidden;
+    overflow: clip;
     touch-action: none;
 }
 

@@ -14,6 +14,11 @@ function hearts(){
 
 setInterval(hearts, 100);
 
-function scrollToBottom() {
-    document.querySelector('.screens__track').classList.add('is-revealed');
+async function scrollToBottom() {
+    const track = document.querySelector('.screens__track');
+    track.querySelector('.container').inert = true;
+    track.classList.add('is-revealed');
+    await Promise.allSettled(track.getAnimations().map(animation => animation.finished));
+    track.querySelector('.chori-chori').inert = false;
+    document.getElementById('btn').focus({ preventScroll: true });
 }
